@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: springai_demo1
+  # AI配置
+  ai:
+    # openai相关配置
+    openai:
+      # 基础地址
+      base-url: "https://api.xty.app"
+      # AI KEY
+      # 免费key，仅能调用3.5模型
+      api-key: "sk-XXiEJuIc4SLGzPjAa819Ro7gNFxkYjuhhehs6H43IlGnqk2h"
+      # 聊天模型配置
+      chat:
+        options:
+          model: gpt-3.5-turbo
+      #图片生成模型配置
+      image:
+        options:
+          model: dall-e-3
