@@ -1,0 +1,148 @@
+{
+  "last_updated": "2026-04-25T23:52Z",
+  "rules": [
+    {
+      "id": "best-practices",
+      "file": "best-practices.md",
+      "title": "最佳实践",
+      "description": "包含分层架构、依赖注入、异常处理、日志记录、测试覆盖、配置分离等最佳实践",
+      "path": ".trae/rules/best-practices.md",
+      "size": 11296,
+      "last_modified": "2026-04-24T15:26:23Z",
+      "topics": [
+        "architecture",
+        "dependency-injection",
+        "exception-handling",
+        "logging",
+        "testing",
+        "configuration"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "code-quality",
+      "file": "code-quality.md",
+      "title": "代码质量规范",
+      "description": "包含代码风格、注释规范、代码质量要求和代码检查工具的详细规范",
+      "path": ".trae/rules/code-quality.md",
+      "size": 7512,
+      "last_modified": "2026-04-24T15:26:31Z",
+      "topics": [
+        "code-style",
+        "comments",
+        "quality",
+        "tools"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "configuration",
+      "file": "configuration.md",
+      "title": "配置规范",
+      "description": "包含配置文件结构、环境变量管理和依赖管理的详细规范",
+      "path": ".trae/rules/configuration.md",
+      "size": 7928,
+      "last_modified": "2026-04-24T15:26:36Z",
+      "topics": [
+        "configuration",
+        "environment-variables",
+        "dependencies"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "directory",
+      "file": "directory.md",
+      "title": "目录结构规范",
+      "description": "包含整体目录结构、代码目录结构、资源文件目录和测试目录结构的详细规范",
+      "path": ".trae/rules/directory.md",
+      "size": 3934,
+      "last_modified": "2026-04-24T15:26:42Z",
+      "topics": [
+        "directory-structure",
+        "project-layout"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "naming",
+      "file": "naming.md",
+      "title": "命名规范",
+      "description": "包含包命名、类命名、方法命名和变量命名的详细规范",
+      "path": ".trae/rules/naming.md",
+      "size": 5214,
+      "last_modified": "2026-04-24T15:26:48Z",
+      "topics": [
+        "naming-conventions",
+        "coding-standards"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "version-control",
+      "file": "version-control.md",
+      "title": "版本控制规范",
+      "description": "包含Git工作流、.gitignore配置、提交规范和版本标签等详细内容",
+      "path": ".trae/rules/version-control.md",
+      "size": 7627,
+      "last_modified": "2026-04-24T15:26:54Z",
+      "topics": [
+        "git",
+        "version-control",
+        "commit-conventions"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "tools",
+      "file": "tools.md",
+      "title": "工具推荐",
+      "description": "包含IDE、构建工具、版本控制、代码质量工具、测试工具、CI/CD工具、容器化工具等推荐",
+      "path": ".trae/rules/tools.md",
+      "size": 11400,
+      "last_modified": "2026-04-24T15:26:59Z",
+      "topics": [
+        "tools",
+        "ide",
+        "build-tools",
+        "ci-cd",
+        "containerization"
+      ],
+      "priority": 7
+    },
+    {
+      "id": "mysql",
+      "file": "mysql.md",
+      "title": "MySQL数据库规范",
+      "description": "包含MySQL数据库设计、表结构、字段命名、索引设计、SQL编写等规范",
+      "path": ".trae/rules/mysql.md",
+      "size": 12073,
+      "last_modified": "2026-04-24T15:31:24Z",
+      "topics": [
+        "mysql",
+        "database",
+        "sql",
+        "performance",
+        "security"
+      ],
+      "priority": 8
+    },
+    {
+      "id": "maven",
+      "file": "maven.md",
+      "title": "Maven使用规范",
+      "description": "包含Maven项目结构、POM配置、依赖管理、构建流程、插件使用等详细规范",
+      "path": ".trae/rules/maven.md",
+      "size": 15814,
+      "last_modified": "2026-04-25T15:17:47Z",
+      "topics": [
+        "maven",
+        "build",
+        "dependencies",
+        "project-management",
+        "ci-cd"
+      ],
+      "priority": 9
+    }
+  ]
+}

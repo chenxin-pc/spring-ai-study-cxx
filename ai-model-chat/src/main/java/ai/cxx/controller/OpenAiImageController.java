@@ -28,7 +28,6 @@ public class OpenAiImageController {
                         .N(1)
                         .height(1024)
                         .width(1024).build())
-
         );
         String url = response.getResult().getOutput().getUrl();
         return "<img src=\"" + url + "\" />";

@@ -1,7 +1,6 @@
 package ai.cxx.controller;
 
 import ai.cxx.service.MilvusService;
-import com.google.gson.JsonObject;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 

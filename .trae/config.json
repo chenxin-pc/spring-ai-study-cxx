@@ -1,0 +1,27 @@
+{
+  "rules": {
+    "enabled": true,
+    "load_strategy": "on_demand",
+    "index_enabled": true,
+    "index_path": ".trae/rules_index.json",
+    "auto_reload": false,
+    "reload_interval": 3600,
+    "included_patterns": ["*.md"],
+    "excluded_patterns": [],
+    "priority": [
+      "best-practices.md",
+      "code-quality.md",
+      "configuration.md",
+      "directory.md",
+      "naming.md",
+      "version-control.md",
+      "tools.md"
+    ]
+  },
+  "context": {
+    "max_size": 10000,
+    "cache_enabled": true,
+    "cache_ttl": 86400,
+    "smart_loading": true
+  }
+}
